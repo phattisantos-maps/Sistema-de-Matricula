@@ -1,8 +1,9 @@
-#include "EstudianteRegular.h"
+#include "Estudianteregular.h"
 
-EstudianteRegular::EstudianteRegular(string id,string nombre,int cicloActual,int creditosBase,int creditosExtra):Estudiante(id,nombre,cicloActual,creditosBase,creditosExtra){
-}
+EstudianteRegular::EstudianteRegular(const std::string& id, const std::string& nombre,
+                                     int cicloActual, int creditosBase, int creditosExtra)
+    : Estudiante(id, nombre, cicloActual, creditosBase, creditosExtra) {}
 
-string EstudianteRegular::getTipoEstudiante(){
+std::string EstudianteRegular::getTipoEstudiante() const {
     return "Regular";
 }

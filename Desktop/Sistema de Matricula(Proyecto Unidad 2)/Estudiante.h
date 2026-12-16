@@ -12,7 +12,7 @@ class Estudiante:public Usuario{
     	Estudiante(string id,string nombre,int cicloActual,int creditosBase,int creditosExtra);
     	void mostrarMenu();
     	int getLimiteCreditos();
-    	virtual string getTipoEstudiante()=0;
+    	virtual string getTipoEstudiante() const =0;
     	bool estaConfirmada();
     	void confirmarMatricula();
     	bool operator==(Estudiante& otro);
