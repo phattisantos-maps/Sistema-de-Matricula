@@ -1,0 +1,23 @@
+# Ejecutables y archivos objeto generados al compilar C++
+*.exe
+*.out
+*.o
+*.obj
+*.gch
+*.pch
+
+# Archivos de salida o reportes generados en ejecución
+reporte.txt
+reporte_general.txt
+reporte_matriculas.txt
+datos_sistema.txt
+
+# Configuración local de editores / IDEs
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
