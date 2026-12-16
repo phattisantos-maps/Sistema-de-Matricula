@@ -1,6 +1,5 @@
 #ifndef ESTUDIANTE_REGULAR_H
 #define ESTUDIANTE_REGULAR_H
-
 #include "Estudiante.h"
 
 class EstudianteRegular:public Estudiante{
