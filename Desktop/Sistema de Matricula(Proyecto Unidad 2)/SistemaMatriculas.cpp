@@ -73,3 +73,46 @@ bool SistemaMatriculas::convertirASobrecupo(const std::string& estudianteId, int
     }
     return false; // No se encontró el estudiante
 }
+bool SistemaMatriculas::guardarDatos() const {
+    std::ofstream archivo("datos_sistema.txt"); // Abre archivo de salida para guardar estado
+    if (!archivo.is_open()) {
+        return false; // Retorna false si no pudo abrir el archivo
+    }
+    archivo << "CICLO " << cicloHabilitado << " " << (cicloAbierto ? 1 : 0) << "\n"; // Guarda configuración de ciclo
+    archivo << "CURSOS " << cursos.size() << "\n"; // Guarda cantidad de cursos
+    for (const Curso& c : cursos) {
+        archivo << c.getCodigo() << "|" << c.getNombre() << "|" << c.getCreditos() << "\n"; // Guarda cada curso
+    }
+    archivo.close(); // Cierra el archivo de forma limpia
+    return true;
+}
+
+bool SistemaMatriculas::cargarDatos() {
+    std::ifstream archivo("datos_sistema.txt"); // Intenta abrir archivo guardado
+    if (!archivo.is_open()) {
+        return false; // Si aún no existe archivo, no falla el arranque
+    }
+    std::string etiqueta;
+    if (archivo >> etiqueta >> cicloHabilitado >> cicloAbierto) {
+        archivo.close(); // Cierra tras leer ciclo
+        return true;
+    }
+    archivo.close();
+    return false;
+}
+
+bool SistemaMatriculas::exportarReporteTxt(const std::string& ruta) const {
+    std::ofstream reporte(ruta); // Crea o sobrescribe el archivo de reporte
+    if (!reporte.is_open()) {
+        return false; // Falla si la ruta no se puede escribir
+    }
+    reporte << "=== REPORTE GENERAL DE MATRICULAS ===\n"; // Título del reporte
+    reporte << "Ciclo habilitado: " << cicloHabilitado << "\n"; // Ciclo actual
+    reporte << "Estado del ciclo: " << (cicloAbierto ? "Abierto" : "Cerrado") << "\n"; // Estado
+    reporte << "Total de usuarios: " << usuarios.size() << "\n"; // Cantidad de usuarios
+    reporte << "Total de cursos: " << cursos.size() << "\n"; // Cantidad de cursos
+    reporte << "Total de secciones: " << secciones.size() << "\n"; // Cantidad de secciones
+    reporte.close(); // Cierra el archivo
+    return true;
+}
+
