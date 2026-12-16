@@ -1,0 +1,36 @@
+=== REPORTE GENERAL DEL SISTEMA DE MATRICULAS ===
+Ciclo activo: 1
+Estado del ciclo: Abierto
+Usuarios registrados: 8
+Administradores: 1
+Docentes: 3
+Estudiantes: 4
+Estudiantes con sobrecupo: 1
+Cursos registrados: 4
+Secciones registradas: 4
+Matriculas registradas: 3
+Matriculas confirmadas: 2
+Matriculas pendientes: 1
+
+=== CURSOS ===
+[CUR-01] Programacion Avanzada - 4 creditos
+[CUR-02] Matematica Discreta - 4 creditos
+[CUR-03] Base de Datos - 4 creditos
+[CUR-04] 1 - 4 creditos
+
+=== SECCIONES ===
+[SEC-01] Curso CUR-01 | Docente DOC-01 | Manana [A] | Lunes 8-10 | Cupos 2/30
+[SEC-02] Curso CUR-02 | Docente DOC-02 | Tarde [B] | Miercoles 14-16 | Cupos 1/25
+[SEC-03] Curso CUR-03 | Docente DOC-01 | Noche [C] | Jueves 18-20 | Cupos 0/28
+[SEC-04] Curso CUR-04 | Docente DOC-03 | Manana [A] | Lunes 8-10 | Cupos 0/10
+
+=== MATRICULAS ===
+Matricula: MAT-01 | Estudiante: EST-01 | Ciclo: 1 | Estado: Confirmada
+Secciones (1):
+  - SEC-01
+Matricula: MAT-02 | Estudiante: EST-03 | Ciclo: 1 | Estado: Pendiente
+Secciones (1):
+  - SEC-02
+Matricula: MAT-03 | Estudiante: EST-04 | Ciclo: 1 | Estado: Confirmada
+Secciones (1):
+  - SEC-01

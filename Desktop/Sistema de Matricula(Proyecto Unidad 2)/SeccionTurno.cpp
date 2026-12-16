@@ -50,6 +50,12 @@ bool SeccionTurno::registrarAlumno(){
     return true;
 }
 
+bool SeccionTurno::liberarAlumno(){
+    if(inscritos<=0) return false;
+    inscritos--;
+    return true;
+}
+
 void SeccionTurno::mostrar(){
     cout<<"\nCodigo: "<<codigoSeccion<<endl;
     cout<<"Curso: "<<curso.getNombre()<<endl;
@@ -59,3 +65,10 @@ void SeccionTurno::mostrar(){
     cout<<"Horario: "<<horaInicio<<" - "<<horaFin<<endl;
     cout<<"Inscritos: "<<inscritos<<"/"<<cupoMaximo<<endl;
 }
+
+string SeccionTurno::getTurno() const { return turno; }
+string SeccionTurno::getDocenteId() const { return docenteId; }
+string SeccionTurno::getDia() const { return dia; }
+int SeccionTurno::getHoraInicio() const { return horaInicio; }
+int SeccionTurno::getHoraFin() const { return horaFin; }
+int SeccionTurno::getCupoMaximo() const { return cupoMaximo; }

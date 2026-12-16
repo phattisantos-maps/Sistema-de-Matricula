@@ -23,7 +23,14 @@ class SeccionTurno{
     	bool hayCruce(string diaOtro,int inicioOtro,int finOtro);
     	bool tieneCupo();
     	bool registrarAlumno();
+    	bool liberarAlumno();
     	void mostrar();
+    	string getTurno() const;
+    	string getDocenteId() const;
+    	string getDia() const;
+    	int getHoraInicio() const;
+    	int getHoraFin() const;
+    	int getCupoMaximo() const;
 };
 
 #endif
