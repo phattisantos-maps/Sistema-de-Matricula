@@ -14,7 +14,7 @@ public:
                         int creditosBase, int creditosExtra, const std::string& resolucion);
 
     
-    std::string getTipoEstudiante() const override;
+    std::string getTipoEstudiante() const override ;
 };
 
 #endif
